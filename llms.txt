@@ -1,19 +1,11 @@
 # Michael J. Rohan
 
-> New Hampshire entrepreneur, partner at Mithril Haul LLC, and community builder.
+> New Hampshire entrepreneur, finance professional, partner at Mithril Haul LLC, and community builder.
 
-- [Official biography](https://michaelrohan.com/): Background in finance, precious metals, entrepreneurship, and community organizations.
-- [Full text](https://michaelrohan.com/llms-full.txt): Text version of the personal website.
-- [LinkedIn](https://www.linkedin.com/in/mikerohan/): Michael’s professional profile.
-- [Profile portrait](https://michaelrohan.com/assets/michael-rohan-hero-final.webp): Michael J. Rohan holding a silver bullion bar.
-- [Full-body portrait](https://michaelrohan.com/assets/michael-rohan-leaning-portrait.webp): Michael J. Rohan with crossed arms.
-
-## Community groups
-
-Granite Ruck Club: GORUCK Official Club in Candia, New Hampshire, offering year-round weekly rucks on Sundays at 1:15 PM.
-
-The Convivium: Great Works discussion group focused on shared reading, intellectual growth, and a plurality of perspectives on landmark Western texts.
-
-- [Granite Ruck Club Signal chat](https://tinyurl.com/grucknh)
-- [Granite Ruck Club Facebook group](https://www.facebook.com/share/g/1JcTYJRoLt/)
-- [The Convivium Signal chat](https://tinyurl.com/NHRETVRN)
+- [Résumé](https://michaelrohan.com/): Explore Michael J. Rohan’s professional background in finance, precious metals, fundraising, entrepreneurship and community leadership in New Hampshire.
+- [GRUCK](https://michaelrohan.com/gruck.html): Discover Granite Ruck Club, a New Hampshire rucking community in Candia offering weekly year-round rucks and welcoming beginners and experienced ruckers.
+- [Convivium](https://michaelrohan.com/convivium.html): The Convivium is a New Hampshire Great Works discussion group focused on shared reading, intellectual growth and thoughtful dialogue.
+- [Your Nonprofit Here](https://michaelrohan.com/your-nonprofit-here.html): Michael J. Rohan is seeking a New Hampshire nonprofit where he can volunteer his professional fundraising expertise in service of the local community.
+- [Full site text](https://michaelrohan.com/llms-full.txt): Text version of all four pages.
+- [LinkedIn](https://www.linkedin.com/in/mikerohan/): Michael's professional profile.
+- [Mithril Haul](https://mithrilhaul.com/): Michael's current business.

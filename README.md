@@ -1,26 +1,40 @@
 # MichaelRohan.com
 
-Original, responsive one-page portfolio. No dependencies or build process.
+A responsive four-page static portfolio website. No dependencies or build process.
 
-## Live website
+## Pages
 
-[View MichaelRohan.com](https://derekverbrugge.github.io/MichaelRohan.com/)
+- `index.html`: professional résumé, networking, philosophy and blog sampler.
+- `gruck.html`: Granite Ruck Club.
+- `convivium.html`: The Convivium.
+- `your-nonprofit-here.html`: volunteer fundraising.
 
 ## Preview
-Run `python3 -m http.server 8000` from this folder, then open http://localhost:8000. The page also opens directly from index.html, using static navigation fallbacks when browser security blocks local fragment loading.
 
-## Publishing notes
-- Confirm the supplied biographical claims (including revenue, valuation, fundraising and personal roles) and photo publication permissions.
-- The unverified global lowest-cost claim is intentionally omitted; add it only with substantiation and a clear comparison basis.
-- Header and footer are separate HTML fragments, with in-page fallbacks to keep navigation accessible without JavaScript and during direct file preview. Update both fallbacks and fragments when changing navigation.
-- Deploy the contents of this directory to the chosen hosting provider. Canonical and indexing files assume https://michaelrohan.com/. Check domain configuration and HTTPS before making it public.
+[GitHub Pages preview](https://derekverbrugge.github.io/MichaelRohan.com/)
 
-## Images
-- `assets/hero-galaxy.webp` — archived spiral galaxy artwork, not used on the current page.
-- `assets/michael-rohan-hero-final.webp` — approved final transparent hero with corrected Royal Canadian Mint silver bar.
-- `assets/michael-rohan-hero-final-social.webp` — matching opaque portrait used for social and structured-data previews.
-- `assets/michael-rohan-leaning-portrait.webp` — approved transparent experience-section cutout.
-- `assets/michael-rohan-community-landscape.webp` — community section photograph.
-- `assets/michael-rohan-with-column.webp` — alternate full-body cutout, retained for future layouts.
+Run `python3 -m http.server 8000` from this folder and visit http://localhost:8000. The HTML pages also have static navigation fallbacks for file previews and when JavaScript is unavailable.
 
-Original photographs remain in the assets directory. The replacement assets are retouched images supplied in the site revision.
+## Publishing and ownership
+
+- Keep the domain at the chosen registrar (e.g., GoDaddy). The static site may be hosted independently via GitHub Pages or Cloudflare Pages.
+- Connect the chosen host to this repository and publish the root directory of the main branch. No build command is needed.
+- Attach the domain at the host, then follow that host's DNS instructions at the DNS provider. Preserve any unrelated records (especially email-related records). Verify HTTPS and both apex and www behavior.
+- Canonical URLs, sitemap and social metadata assume https://michaelrohan.com/. Verify the domain before announcing launch.
+- Transfer the repository to Michael's GitHub account if he wishes to control the source code; ensure the deployment provider and domain are also under appropriate ownership.
+
+## Updating the site
+
+- Header and footer fragments are in `header.html` and `footer.html`; the lightweight `assets/site.js` loads them and sets the current navigation state and year. Also update the fallback markup in each page when navigation changes.
+- Each page has independent SEO metadata and structured data. Keep `sitemap.xml`, `robots.txt`, `llms.txt` and `llms-full.txt` in sync when publishing content.
+- The blog sampler is within the résumé page at `#blog`. Add Michael's actual writing when he provides it.
+- The live pages use the three original-photo assets from the initial portfolio commit (silver, showroom and discussion). Replace these with approved real photographs when available. The layout does not depend on transparent cutouts.
+
+## Remaining client inputs
+
+- Confirm the résumé wording, job titles, dates, revenue/valuation/fundraising claims and education details; current content is based on previously supplied copy.
+- Review and expand GRUCK and Convivium narratives; confirm event and contact group details.
+- Confirm the nonprofit copy, particularly the St. Jude fundraising distinction.
+- Michael to schedule a photographer at the showroom and supply approved replacement photos; use original photos or manually background-removed versions only.
+- Provide actual blog posts for publication; no invented articles have been added.
+- Confirm photo publication permissions and domain settings.
