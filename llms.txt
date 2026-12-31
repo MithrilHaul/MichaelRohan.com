@@ -9,3 +9,6 @@
 - [Full site text](https://michaelrohan.com/llms-full.txt): Text version of all four pages.
 - [LinkedIn](https://www.linkedin.com/in/mikerohan/): Michael's professional profile.
 - [Mithril Haul](https://mithrilhaul.com/): Michael's current business.
+
+## Press
+- [Mithril Haul Precious Metals — Concord NH Spotlight](https://concordnhspotlight.com/concord-nh/mithril-haul-precious-metals/): Local business feature based on interviews with Mithril Haul's owners, including Michael's finance background and community initiatives.
