@@ -127,4 +127,3 @@ h1 span { color: var(--accent); }
 .philosophy::after { right: auto; left: clamp(.5rem, 3vw, 2.8rem); }
 
 /* Temporary post-transfer access verification banner. */
-.access-alert { background: #591f2a; color: #f6f3eb; padding: .7rem 1rem; text-align: center; font-weight: 650; line-height: 1.4; border-top: 1px solid #c3767c; }
