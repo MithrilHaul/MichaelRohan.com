@@ -14,7 +14,9 @@
   --dark: #212c25;
   --green: #151f17;
   --burgundy-hover: #462227;
-  --serif: Georgia, 'Times New Roman', serif;
+  --display: 'Cinzel Decorative', 'Cinzel', Georgia, 'Times New Roman', serif;
+  --serif: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --reading-serif: Georgia, 'Times New Roman', serif;
   --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -148,3 +150,27 @@ body[data-page="gruck.html"] .page-hero .button:hover,
 body[data-page="gruck.html"] .section.wrap .button:hover { background: var(--green); }
 body[data-page="gruck.html"] .about-section .button { background: var(--burgundy); }
 body[data-page="gruck.html"] .about-section .button:hover { background: var(--burgundy-hover); }
+
+
+/* Classical lettering inspired by the GRUCK / Convivium business card. */
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.9rem,5.7vw,6rem); line-height: 1.12; letter-spacing: -.035em; text-transform: uppercase; }
+.page-hero h1 { font-size: clamp(2.7rem,4.7vw,5.15rem); }
+h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.85rem,3.6vw,3.5rem); line-height: 1.15; letter-spacing: -.025em; }
+h3 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.3rem,2.1vw,1.85rem); line-height: 1.2; letter-spacing: -.015em; }
+.wordmark { font-family: var(--display); font-weight: 400; font-size: clamp(1.05rem,2vw,1.4rem); letter-spacing: 0; }
+.hero-role { font-family: var(--serif); font-weight: 500; font-size: clamp(1.15rem,1.9vw,1.6rem); line-height: 1.4; }
+.eyebrow, nav a, .button, .text-link, .card-link, .entry-role { font-family: var(--serif); font-weight: 700; }
+nav a { font-size: .84rem; }
+.button { font-size: .9rem; }
+.body-copy .lead { font-family: var(--reading-serif); }
+.philosophy h2 { font-size: clamp(2rem,4.7vw,4.3rem); }
+.detail-panel h2 { font-size: clamp(1.7rem,3.3vw,3.1rem); }
+@media (max-width: 760px) {
+  h1 { font-size: clamp(2.3rem,7.7vw,3.8rem); }
+  .page-hero h1 { font-size: clamp(2.05rem,7vw,3.65rem); }
+  nav a { font-size: .79rem; }
+}
+@media (max-width: 360px) {
+  h1 { font-size: 2rem; }
+  .page-hero h1 { font-size: 1.85rem; }
+}
