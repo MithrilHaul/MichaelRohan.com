@@ -174,3 +174,16 @@ nav a { font-size: .84rem; }
   h1 { font-size: 2rem; }
   .page-hero h1 { font-size: 1.85rem; }
 }
+
+
+/* Keep the decorative swash on MICHAEL clear of the middle initial. */
+#hero-heading { letter-spacing: -.015em; }
+#hero-heading .middle-initial {
+  display: inline-block;
+  margin-inline-start: .13em;
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: 0;
+  color: inherit;
+  white-space: nowrap;
+}
