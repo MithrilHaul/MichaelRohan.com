@@ -176,11 +176,17 @@ nav a { font-size: .84rem; }
 }
 
 
-/* Keep the decorative swash on MICHAEL clear of the middle initial. */
+/* Use the matching plain Cinzel L and J to prevent ornamental swash collisions. */
 #hero-heading { letter-spacing: -.015em; }
+#hero-heading .name-ending {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: 0;
+  color: inherit;
+}
 #hero-heading .middle-initial {
   display: inline-block;
-  margin-inline-start: .13em;
+  margin-inline-start: .24em;
   font-family: var(--serif);
   font-weight: 700;
   letter-spacing: 0;
