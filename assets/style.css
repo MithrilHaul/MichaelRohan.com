@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
-  --forest: #1a261e;
-  --burgundy: #542a2f;
+  --forest: #162019;
+  --burgundy: #462327;
   --ivory: #eee7d9;
   --paper: var(--forest);
   --white: var(--ivory);
@@ -10,10 +10,10 @@
   --accent: #f4e4cb;
   --accent-deep: var(--burgundy);
   --accent-hover: #fff8eb;
-  --rule: #3f4b42;
-  --dark: #212c25;
-  --green: #151f17;
-  --burgundy-hover: #462227;
+  --rule: #354038;
+  --dark: #1c251f;
+  --green: #121a13;
+  --burgundy-hover: #3b1d21;
   --display: 'Cinzel Decorative', 'Cinzel', Georgia, 'Times New Roman', serif;
   --serif: 'Cinzel', Georgia, 'Times New Roman', serif;
   --reading-serif: Georgia, 'Times New Roman', serif;
@@ -137,7 +137,7 @@ h1 span { color: var(--accent); }
 /* The business card pairs GRUCK's burgundy with Convivium's forest green. */
 .about-section .button { background: var(--forest); }
 .about-section .button:hover { background: var(--green); }
-.link-card[href="gruck.html"] { background: var(--burgundy); border-color: #764d52; }
+.link-card[href="gruck.html"] { background: var(--burgundy); border-color: #634145; }
 .link-card[href="gruck.html"]:hover, .link-card[href="gruck.html"]:focus-visible { background: var(--burgundy-hover); border-color: var(--accent); }
 .link-card[href="convivium.html"] { background: var(--forest); }
 /* Reverse only GRUCK's main section colors; the shared navigation stays forest green. */
