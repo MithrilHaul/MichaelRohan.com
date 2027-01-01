@@ -186,7 +186,7 @@ nav a { font-size: .84rem; }
 }
 #hero-heading .middle-initial {
   display: inline-block;
-  margin-inline-start: .24em;
+  margin-inline-start: .48em;
   font-family: var(--serif);
   font-weight: 700;
   letter-spacing: 0;
