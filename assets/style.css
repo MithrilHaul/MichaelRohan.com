@@ -255,3 +255,7 @@ body[data-page="gruck.html"] .gruck-hero .button-secondary:hover { background: v
 @media (max-width: 360px) {
   .gruck-hero .gruck-actions .button { padding-inline: .35rem; font-size: .77rem; }
 }
+
+/* Convivium group photo: preserve the full landscape composition. */
+.convivium-group-photo { margin-top: clamp(2rem, 4vw, 3.5rem); border: 1px solid var(--rule); background: var(--dark); overflow: hidden; }
+.convivium-group-photo img { display: block; width: 100%; height: auto; }
